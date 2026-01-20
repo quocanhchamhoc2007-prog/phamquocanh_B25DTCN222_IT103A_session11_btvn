@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    background-color: rgb(251, 245, 245);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+.logo {
+    color: coral;
+}
+.bnt Button {
+    color: white;
+    background-color: coral;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+}
+.nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+.nav a:hover {
+    padding: 20px;
+    background-color: azure;
+    border-radius: 15px;
+
+}
+.tong {
+    background-image: url(./361bd1d27b5653a70677cfbf87b482bf1029e145.png);
+    
+}
+.note {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: azure;
+    padding: 200px;
+}
+.memu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: rgb(251, 244, 235);
+    padding: 40px;
+   
+}
+.title {
+    color: coral;
+}
+.listmenu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+   
+}
+.menu_con {
+    display: flex;
+    flex-direction: column;
+    background-color:white;
+    border-radius: 20px;
+    gap: 20px;
+}
+.ten {
+    text-align: center;
+   
+}
+.Gia {
+    color: coral;
+}
+.Thucdon {
+    padding: 40px;
+    background: #fff6ed;
+    display: flex;
+    flex-direction: column;
+}
+.title h1 {
+    text-align: center;
+    color: #f26b4f;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+.tong1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+   
+}
+
+.item {
+    width: 300px;                 
+    padding: 16px 20px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    display: flex;               
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item p {
+    color: #f26b4f;
+}
+footer {
+    background: #3a2e2e;
+    color: #d6d6d6;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ft {
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 20px 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.con {
+    width: 30%;
+}
+.con h3 {
+    color: #ff7a45;
+    font-size: 18px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.con p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cfcfcf;
+    white-space: pre-line;
+}
+
+.Con-2 {
+    width: 100%;
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #bfbfbf;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+.menu_con {
+    transition: all 0.25s;
+}
+.menu_con:hover {
+    transform: translateY(-15px);
+}
+.item {
+    transition: all 0.25s ;
+}
+.item:hover {
+    transform: translateY(-15px);
+}
